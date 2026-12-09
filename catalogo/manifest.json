@@ -1,6 +1,6 @@
 {
-  "catalogVersion": 3,
+  "catalogVersion": 4,
   "url": "https://osinisterra.github.io/myfinances-site/catalogo/catalog.json",
-  "sha256": "89cd588040cd2958bf5810fd33abb6171977902f8b2725bfa0210259af6235a6",
-  "signature": "MEYCIQDj8XiNxTh7riUuThaUu3LAjw3xuBvX7QAwFr/iyTBUEQIhAP1C+o+5Ll7YxjnCDv1BpqRhphhMTX1XylJV7pI2XBe7"
+  "sha256": "d6a174666a24f9d9ed3470ae0e44709cbae9f5d7a8a2df645fc0922e2cfed8b1",
+  "signature": "MEUCIE8GyUqSrbaVoOyGDqHWmdlBkyRtaIphAXkYRIhCE4QRAiEA51f099O7LRreUV9Bxn5MVM6jED4X8j1IQWM17SbN4r0="
 }

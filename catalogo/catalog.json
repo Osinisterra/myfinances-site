@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 3,
- "updated": "2026-11-22",
+ "catalogVersion": 4,
+ "updated": "2026-12-09",
  "note": "Catálogo de entidades, remitentes y plantillas de correos bancarios de Colombia. Separado del motor: se puede actualizar sin publicar la app. Solo patrones confirmados (VERIFIED_REAL) o documentados por fuente identificable (DOCUMENTED); lo inferido nunca registra solo.",
  "evidenceConfidence": {
   "VERIFIED_REAL": 95,
@@ -482,6 +482,354 @@
    ]
   },
   {
+   "id": "bancopopular",
+   "name": "Banco Popular",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "bancopopular.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "banco popular"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "itau",
+   "name": "Itaú Colombia",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "itau.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "itau",
+    "itaú"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "colpatria",
+   "name": "Scotiabank Colpatria",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "scotiabankcolpatria.com",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "colpatria",
+    "scotiabank colpatria"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "gnbsudameris",
+   "name": "Banco GNB Sudameris",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "gnbsudameris.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "gnb sudameris",
+    "sudameris"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "pichincha",
+   "name": "Banco Pichincha",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "bancopichincha.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "banco pichincha"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "bancoagrario",
+   "name": "Banco Agrario",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "bancoagrario.gov.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "banco agrario"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "finandina",
+   "name": "Banco Finandina",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "bancofinandina.com",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "finandina"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "serfinanza",
+   "name": "Banco Serfinanza",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "bancoserfinanza.com",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "serfinanza"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "bancow",
+   "name": "Banco W",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "bancow.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "banco w"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "mibanco",
+   "name": "Mibanco",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "mibanco.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "mibanco"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "bancamia",
+   "name": "Bancamía",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "bancamia.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "bancamia",
+    "bancamía"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "coopcentral",
+   "name": "Banco Coopcentral",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "coopcentral.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "coopcentral"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "bancoomeva",
+   "name": "Bancoomeva",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "bancoomeva.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "bancoomeva"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "santander",
+   "name": "Banco Santander Colombia",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "santander.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "santander"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "tuya",
+   "name": "Tuya",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "tuya.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "tuya",
+    "tarjeta exito"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "confiar",
+   "name": "Confiar Cooperativa",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "confiar.coop",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "confiar"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "uala",
+   "name": "Ualá Colombia",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "uala.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "uala",
+    "ualá"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "movii",
+   "name": "Movii",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "movii.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "movii"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
+   "id": "dale",
+   "name": "dale!",
+   "kind": "bank",
+   "institution": "otra",
+   "domains": [
+    {
+     "domain": "dale.com.co",
+     "evidence": "INFERRED",
+     "source": "Dominio del sitio oficial de la entidad"
+    }
+   ],
+   "aliases": [
+    "dale!"
+   ],
+   "documentaryCoverage": 0,
+   "notes": "Solo identificación por dominio oficial (inferido), para reconocer sus extractos con el lector general. Sin plantillas."
+  },
+  {
    "id": "pse",
    "name": "PSE (ACH Colombia)",
    "kind": "payment_network",
@@ -637,6 +985,40 @@
    "source": "Documentación oficial de seguridad de Banco de Occidente (aportada por el usuario, 22-11-2026): dirección de referencia; no se sabe qué tipos envía",
    "status": "active",
    "updated": "2026-11-22"
+  }
+ ],
+ "statementKeywords": [
+  "extracto",
+  "estado de cuenta",
+  "estado de tu cuenta",
+  "resumen de tu cuenta",
+  "resumen mensual",
+  "resumen de movimientos",
+  "factura de tu tarjeta",
+  "tu factura",
+  "statement"
+ ],
+ "statementSenders": [
+  {
+   "address": "extractosbancolombia@extractos.documentosbancolombia.com",
+   "entity": "bancolombia",
+   "evidence": "VERIFIED_REAL",
+   "source": "Extractos reales del usuario (2026-11)",
+   "status": "active"
+  },
+  {
+   "address": "somos@notificaciones.nequi.com.co",
+   "entity": "nequi",
+   "evidence": "VERIFIED_REAL",
+   "source": "\"¡Solicitud de extracto en tu Nequi!\", correo real del usuario (2026-12-07); el mismo remitente manda publicidad: solo cuentan los correos con PDF",
+   "status": "active"
+  },
+  {
+   "address": "nu@nu.com.co",
+   "entity": "nu",
+   "evidence": "VERIFIED_REAL",
+   "source": "\"El extracto de tu Cuenta Nu ya está aquí\", correo real del usuario (2026-12-06)",
+   "status": "active"
   }
  ],
  "templates": [
